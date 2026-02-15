@@ -1,0 +1,16 @@
+{
+  "hashes": {
+    "sha256": "819d326c37f1163ca5aecd447cf64818bc15aefa7a432cc9682bf9689abf348d",
+    "md5": "b3f6a141b0931cb1a3f12c850a12dc49",
+    "sha1": "b03fabc4f6a81878fc3110052ca00d917edf3ef2",
+    "sha512": "c6ad4ac21943f6f155aee5037faf8e3582659caa59baea53aecacc09573b633648578ea71dcf44c89316f3f7a5cb6ab9025438b17932ff5a50ba7c7be3899960"
+  },
+  "stego_metadata": {
+    "original_size": 18088,
+    "timestamp": "2025-10-09T16:25:17.905531"
+  },
+  "original_filename": "decrypted_10ca9d0fd832_morse code coding questions.docx",
+  "protocol": "aes_gcm",
+  "algorithm": "AES-256-GCM",
+  "salt": "pAK99PU/5gE1fMCxSfRucg=="
+}

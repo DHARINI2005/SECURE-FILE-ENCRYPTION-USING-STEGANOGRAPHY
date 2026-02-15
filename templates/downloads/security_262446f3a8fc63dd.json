@@ -1,0 +1,16 @@
+{
+  "hashes": {
+    "sha256": "ade26b6f2bf89fa5206d9a3c9bf617dde8f464d5bf14d7a8a3b1d0f3ee4c1341",
+    "md5": "77eaf0371034ffc9132b2c0237db0568",
+    "sha1": "5f4fc71224bdbf351eb1d6e196806669e73681f3",
+    "sha512": "025429b74c6fc9f4948969b535a5e99944e44d16675a9c38342f9e337b215421fe57cdbf88ddb89ccfb89f8c3b0494b2dd947f1df31df347bf9872f5525005e5"
+  },
+  "stego_metadata": {
+    "original_size": 66923,
+    "timestamp": "2025-10-08T13:33:35.619580"
+  },
+  "original_filename": "er diagram.docx",
+  "protocol": "aes_gcm",
+  "algorithm": "AES-256-GCM",
+  "salt": "xPsCmsr/q86d5CbrJnlSzA=="
+}

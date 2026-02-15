@@ -1,0 +1,15 @@
+{
+  "hashes": {
+    "sha256": "6204173522445eb1606288e2a74d3ad50dd6f39e5dc955d13a83f545e31368a7",
+    "md5": "ffdd87bd60f615082e19660fe62101c5",
+    "sha1": "d2ac94f1261362a1949499b396af18060814ea80",
+    "sha512": "00636d1d4cb518c5abdbd984b5b956d104dab2a37ca9e734fa7017bb1068d84602e59ca5b25573f686d3a875a7ff15f57163950dcd6823f46b586d0aa72b3659"
+  },
+  "stego_metadata": {
+    "original_size": 77487,
+    "timestamp": "2025-10-09T16:29:04.033146"
+  },
+  "original_filename": "Lab-problems -12 to 16.docx",
+  "protocol": "aes_gcm",
+  "algorithm": "AES-256-GCM"
+}

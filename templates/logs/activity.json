@@ -1,0 +1,128 @@
+[
+  {
+    "timestamp": "2025-10-08T13:33:35.051027",
+    "action": "encode_start",
+    "file_type": "document",
+    "file_size": 66891,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "f38dab4ae2c15eee21ee317bc5193b5a"
+  },
+  {
+    "timestamp": "2025-10-08T13:33:40.515799",
+    "action": "encode_complete",
+    "file_type": "document",
+    "file_size": 66891,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "f38dab4ae2c15eee21ee317bc5193b5a"
+  },
+  {
+    "timestamp": "2025-10-09T16:23:41.323013",
+    "action": "encode_start",
+    "file_type": "document",
+    "file_size": 250321,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "e78b38a413a68f0314048feb039dd816"
+  },
+  {
+    "timestamp": "2025-10-09T16:23:54.998096",
+    "action": "encode_complete",
+    "file_type": "document",
+    "file_size": 250321,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "e78b38a413a68f0314048feb039dd816"
+  },
+  {
+    "timestamp": "2025-10-09T16:25:17.549023",
+    "action": "encode_start",
+    "file_type": "document",
+    "file_size": 18056,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "e78b38a413a68f0314048feb039dd816"
+  },
+  {
+    "timestamp": "2025-10-09T16:25:29.862258",
+    "action": "encode_complete",
+    "file_type": "document",
+    "file_size": 18056,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "e78b38a413a68f0314048feb039dd816"
+  },
+  {
+    "timestamp": "2025-10-09T16:26:23.900725",
+    "action": "decode_start",
+    "file_type": null,
+    "file_size": null,
+    "success": true,
+    "protocol": null,
+    "session_id": "e78b38a413a68f0314048feb039dd816"
+  },
+  {
+    "timestamp": "2025-10-09T16:26:34.848804",
+    "action": "decode_failed",
+    "file_type": null,
+    "file_size": null,
+    "success": false,
+    "protocol": null,
+    "session_id": "e78b38a413a68f0314048feb039dd816"
+  },
+  {
+    "timestamp": "2025-10-09T16:26:48.846290",
+    "action": "decode_start",
+    "file_type": null,
+    "file_size": null,
+    "success": true,
+    "protocol": null,
+    "session_id": "e78b38a413a68f0314048feb039dd816"
+  },
+  {
+    "timestamp": "2025-10-09T16:26:59.701400",
+    "action": "decode_failed",
+    "file_type": null,
+    "file_size": null,
+    "success": false,
+    "protocol": null,
+    "session_id": "e78b38a413a68f0314048feb039dd816"
+  },
+  {
+    "timestamp": "2025-10-09T16:29:03.828287",
+    "action": "encode_start",
+    "file_type": "document",
+    "file_size": 77455,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "e78b38a413a68f0314048feb039dd816"
+  },
+  {
+    "timestamp": "2025-10-09T16:29:16.019618",
+    "action": "encode_complete",
+    "file_type": "document",
+    "file_size": 77455,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "e78b38a413a68f0314048feb039dd816"
+  },
+  {
+    "timestamp": "2025-10-09T16:30:27.192570",
+    "action": "encode_start",
+    "file_type": "document",
+    "file_size": 27446,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "e78b38a413a68f0314048feb039dd816"
+  },
+  {
+    "timestamp": "2025-10-09T16:30:31.955180",
+    "action": "encode_complete",
+    "file_type": "document",
+    "file_size": 27446,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "e78b38a413a68f0314048feb039dd816"
+  }
+]

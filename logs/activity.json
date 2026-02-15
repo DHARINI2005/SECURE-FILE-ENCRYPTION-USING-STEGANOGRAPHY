@@ -1,0 +1,226 @@
+[
+  {
+    "timestamp": "2025-09-28T12:21:14.163694",
+    "action": "encode_start",
+    "file_type": "document",
+    "file_size": 175398,
+    "success": true,
+    "session_id": "705284f3afa5370a83cc14109510237e"
+  },
+  {
+    "timestamp": "2025-09-28T12:21:20.464380",
+    "action": "encode_complete",
+    "file_type": "document",
+    "file_size": 175398,
+    "success": true,
+    "session_id": "705284f3afa5370a83cc14109510237e"
+  },
+  {
+    "timestamp": "2025-09-28T12:22:23.917541",
+    "action": "decode_start",
+    "file_type": null,
+    "file_size": null,
+    "success": true,
+    "session_id": "705284f3afa5370a83cc14109510237e"
+  },
+  {
+    "timestamp": "2025-09-28T12:22:29.991313",
+    "action": "decode_complete",
+    "file_type": "document",
+    "file_size": 175398,
+    "success": true,
+    "session_id": "705284f3afa5370a83cc14109510237e"
+  },
+  {
+    "timestamp": "2025-09-28T12:23:56.652125",
+    "action": "decode_start",
+    "file_type": null,
+    "file_size": null,
+    "success": true,
+    "session_id": "705284f3afa5370a83cc14109510237e"
+  },
+  {
+    "timestamp": "2025-09-28T12:23:56.680403",
+    "action": "decode_failed",
+    "file_type": null,
+    "file_size": null,
+    "success": false,
+    "session_id": "705284f3afa5370a83cc14109510237e"
+  },
+  {
+    "timestamp": "2025-09-28T12:25:10.001634",
+    "action": "encode_start",
+    "file_type": "document",
+    "file_size": 134656,
+    "success": true,
+    "session_id": "705284f3afa5370a83cc14109510237e"
+  },
+  {
+    "timestamp": "2025-09-28T12:25:16.751685",
+    "action": "encode_complete",
+    "file_type": "document",
+    "file_size": 134656,
+    "success": true,
+    "session_id": "705284f3afa5370a83cc14109510237e"
+  },
+  {
+    "timestamp": "2025-09-28T12:25:33.684003",
+    "action": "decode_start",
+    "file_type": null,
+    "file_size": null,
+    "success": true,
+    "session_id": "705284f3afa5370a83cc14109510237e"
+  },
+  {
+    "timestamp": "2025-09-28T12:25:40.792960",
+    "action": "decode_complete",
+    "file_type": "document",
+    "file_size": 175398,
+    "success": true,
+    "session_id": "705284f3afa5370a83cc14109510237e"
+  },
+  {
+    "timestamp": "2025-10-08T13:38:26.312737",
+    "action": "encode_start",
+    "file_type": "document",
+    "file_size": 14457,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "0be108f23945ff6bae250bbc73d78627"
+  },
+  {
+    "timestamp": "2025-10-08T13:38:33.595669",
+    "action": "encode_complete",
+    "file_type": "document",
+    "file_size": 14457,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "0be108f23945ff6bae250bbc73d78627"
+  },
+  {
+    "timestamp": "2025-10-08T13:44:10.391054",
+    "action": "decode_start",
+    "file_type": null,
+    "file_size": null,
+    "success": true,
+    "protocol": null,
+    "session_id": "0be108f23945ff6bae250bbc73d78627"
+  },
+  {
+    "timestamp": "2025-10-08T13:44:13.493212",
+    "action": "decode_complete",
+    "file_type": "document",
+    "file_size": 14457,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "0be108f23945ff6bae250bbc73d78627"
+  },
+  {
+    "timestamp": "2025-10-08T13:47:54.459910",
+    "action": "encode_start",
+    "file_type": "document",
+    "file_size": 147007,
+    "success": true,
+    "protocol": "rsa_hybrid",
+    "session_id": "0be108f23945ff6bae250bbc73d78627"
+  },
+  {
+    "timestamp": "2025-10-08T13:47:57.179349",
+    "action": "encode_complete",
+    "file_type": "document",
+    "file_size": 147007,
+    "success": true,
+    "protocol": "rsa_hybrid",
+    "session_id": "0be108f23945ff6bae250bbc73d78627"
+  },
+  {
+    "timestamp": "2025-10-08T13:48:59.539625",
+    "action": "decode_start",
+    "file_type": null,
+    "file_size": null,
+    "success": true,
+    "protocol": null,
+    "session_id": "0be108f23945ff6bae250bbc73d78627"
+  },
+  {
+    "timestamp": "2025-10-08T13:49:01.549385",
+    "action": "decode_complete",
+    "file_type": "document",
+    "file_size": 147007,
+    "success": true,
+    "protocol": "rsa_hybrid",
+    "session_id": "0be108f23945ff6bae250bbc73d78627"
+  },
+  {
+    "timestamp": "2025-10-08T14:44:41.723747",
+    "action": "encode_start",
+    "file_type": "document",
+    "file_size": 18056,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "0be108f23945ff6bae250bbc73d78627"
+  },
+  {
+    "timestamp": "2025-10-08T14:44:53.957035",
+    "action": "encode_complete",
+    "file_type": "document",
+    "file_size": 18056,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "0be108f23945ff6bae250bbc73d78627"
+  },
+  {
+    "timestamp": "2025-10-08T14:46:32.890653",
+    "action": "decode_start",
+    "file_type": null,
+    "file_size": null,
+    "success": true,
+    "protocol": null,
+    "session_id": "0be108f23945ff6bae250bbc73d78627"
+  },
+  {
+    "timestamp": "2025-10-08T14:46:44.316619",
+    "action": "decode_complete",
+    "file_type": "document",
+    "file_size": 18056,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "0be108f23945ff6bae250bbc73d78627"
+  },
+  {
+    "timestamp": "2025-10-11T09:00:32.887301",
+    "action": "encode_start",
+    "file_type": "executable",
+    "file_size": 70866,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "9c69ab49102f73fe7b82f477377860bf"
+  },
+  {
+    "timestamp": "2025-10-11T09:01:00.814784",
+    "action": "encode_complete",
+    "file_type": "executable",
+    "file_size": 70866,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "9c69ab49102f73fe7b82f477377860bf"
+  },
+  {
+    "timestamp": "2025-10-11T09:01:48.842118",
+    "action": "decode_start",
+    "file_type": null,
+    "file_size": null,
+    "success": true,
+    "protocol": null,
+    "session_id": "9c69ab49102f73fe7b82f477377860bf"
+  },
+  {
+    "timestamp": "2025-10-11T09:02:14.072828",
+    "action": "decode_complete",
+    "file_type": "executable",
+    "file_size": 70866,
+    "success": true,
+    "protocol": "aes_gcm",
+    "session_id": "9c69ab49102f73fe7b82f477377860bf"
+  }
+]

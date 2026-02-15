@@ -1,0 +1,15 @@
+{
+  "hashes": {
+    "sha256": "5742166e0da0cb4d976e6d7b47d3cb32184b93a646c9f01143346403451e5f44",
+    "md5": "b604e7aa53058f52fbe0671c25a25dca",
+    "sha1": "691ba171200522da5fc137f877bcedb546e170fb",
+    "sha512": "6db7912dcd1487a42cf28df211cc72f5a859a958cfae11b1a48317655418ebeec2e5f4d56dff6ca8c050d548b784f72765862fab7cf8d8622d4a12d232acdfa6"
+  },
+  "stego_metadata": {
+    "original_size": 27478,
+    "timestamp": "2025-10-09T16:30:27.275900"
+  },
+  "original_filename": "COMMON PERIODIC TEST-IV.docx",
+  "protocol": "aes_gcm",
+  "algorithm": "AES-256-GCM"
+}

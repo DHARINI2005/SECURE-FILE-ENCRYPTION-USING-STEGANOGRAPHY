@@ -1,0 +1,16 @@
+{
+  "hashes": {
+    "sha256": "9e735326b17d3f5cc7ca5969e7df09d15f865c61587d687df2f3e1eb786020a1",
+    "md5": "fef1822b54b356a0b3a8da1b4d61ed4d",
+    "sha1": "f061a5299cd2c4b505672e814a0665ca03b28101",
+    "sha512": "661f03654aaea40264db3fa28569fadf004ff995366aea5afc03a983c29af477b6174b43d74f973835cacdfada3afe059817d3cf64c67dc59fb3be07c9e60684"
+  },
+  "stego_metadata": {
+    "original_size": 250353,
+    "timestamp": "2025-10-09T16:23:42.040013"
+  },
+  "original_filename": "adarsh-floyd.pdf",
+  "protocol": "aes_gcm",
+  "algorithm": "AES-256-GCM",
+  "salt": "gjg5ubyq0gQEVxprGviQRg=="
+}
